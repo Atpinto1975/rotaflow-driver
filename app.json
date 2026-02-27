@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "RotaFlow Driver",
+    "slug": "rotaflow-driver",
+    "owner": "atpinto",
+    "scheme": "rotaflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.rotaflow.driver",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "${GOOGLE_MAPS_API_KEY}"
+        }
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.rotaflow.driver",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "A app usa a sua localiza\u00e7\u00e3o para guiar as entregas.",
+        "NSCameraUsageDescription": "A app usa a c\u00e2mara para tirar a foto como prova de entrega."
+      },
+      "config": {
+        "googleMapsApiKey": "${GOOGLE_MAPS_API_KEY}"
+      }
+    },
+    "extra": {
+      "supabaseUrl": "${EXPO_PUBLIC_SUPABASE_URL}",
+      "supabaseAnonKey": "${EXPO_PUBLIC_SUPABASE_ANON_KEY}"
+    }
+  }
+}
